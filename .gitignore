@@ -17,3 +17,5 @@ lib/
  
 .DS_Store
 Thumbs.db
+
+ENGINE_DESIGN.md
